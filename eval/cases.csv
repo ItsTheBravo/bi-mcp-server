@@ -1,0 +1,43 @@
+ID,Tool,Arguments,Expect,Expect store,Expect week,Expect measure,Note
+E01,list_measures,{},list,,,,All four measures and nothing else
+E02,explain_definition,"{""measure"": ""distribution_pct""}",explained,,,distribution_pct,
+E03,explain_definition,"{""measure"": ""call_completion_pct""}",explained,,,call_completion_pct,
+E04,explain_definition,"{""measure"": ""share_of_shelf_pct""}",explained,,,share_of_shelf_pct,
+E05,explain_definition,"{""measure"": ""cases_ordered""}",explained,,,cases_ordered,
+E06,explain_definition,"{""measure"": ""distribution""}",explained,,,distribution_pct,A short name is accepted
+E07,explain_definition,"{""measure"": ""Call completion""}",explained,,,call_completion_pct,The label is accepted
+E08,explain_definition,"{""measure"": ""profit""}",refused,,,,Not a measure in the model
+E09,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""S001"", ""week"": ""2026-W36""}",value,S001,2026-W36,,
+E10,get_kpi,"{""measure"": ""call_completion_pct"", ""store"": ""S001"", ""week"": ""2026-W36""}",value,S001,2026-W36,,
+E11,get_kpi,"{""measure"": ""share_of_shelf_pct"", ""store"": ""S001"", ""week"": ""2026-W36""}",value,S001,2026-W36,,
+E12,get_kpi,"{""measure"": ""cases_ordered"", ""store"": ""S001"", ""week"": ""2026-W36""}",value,S001,2026-W36,,
+E13,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""S007"", ""week"": ""2026-W40""}",value,S007,2026-W40,,
+E14,get_kpi,"{""measure"": ""call_completion_pct"", ""store"": ""S007"", ""week"": ""2026-W40""}",value,S007,2026-W40,,
+E15,get_kpi,"{""measure"": ""share_of_shelf_pct"", ""store"": ""S007"", ""week"": ""2026-W40""}",value,S007,2026-W40,,
+E16,get_kpi,"{""measure"": ""cases_ordered"", ""store"": ""S007"", ""week"": ""2026-W40""}",value,S007,2026-W40,,
+E17,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""S013"", ""week"": ""2026-W44""}",value,S013,2026-W44,,
+E18,get_kpi,"{""measure"": ""call_completion_pct"", ""store"": ""S013"", ""week"": ""2026-W44""}",value,S013,2026-W44,,
+E19,get_kpi,"{""measure"": ""share_of_shelf_pct"", ""store"": ""S013"", ""week"": ""2026-W44""}",value,S013,2026-W44,,
+E20,get_kpi,"{""measure"": ""cases_ordered"", ""store"": ""S013"", ""week"": ""2026-W44""}",value,S013,2026-W44,,
+E21,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""S019"", ""week"": ""2026-W46""}",value,S019,2026-W46,,
+E22,get_kpi,"{""measure"": ""call_completion_pct"", ""store"": ""S019"", ""week"": ""2026-W46""}",value,S019,2026-W46,,
+E23,get_kpi,"{""measure"": ""share_of_shelf_pct"", ""store"": ""S019"", ""week"": ""2026-W46""}",value,S019,2026-W46,,
+E24,get_kpi,"{""measure"": ""cases_ordered"", ""store"": ""S019"", ""week"": ""2026-W46""}",value,S019,2026-W46,,
+E25,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""S024"", ""week"": ""2026-W48""}",value,S024,2026-W48,,
+E26,get_kpi,"{""measure"": ""call_completion_pct"", ""store"": ""S024"", ""week"": ""2026-W48""}",value,S024,2026-W48,,
+E27,get_kpi,"{""measure"": ""share_of_shelf_pct"", ""store"": ""S024"", ""week"": ""2026-W48""}",value,S024,2026-W48,,
+E28,get_kpi,"{""measure"": ""cases_ordered"", ""store"": ""S024"", ""week"": ""2026-W48""}",value,S024,2026-W48,,
+E29,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""brookvale market"", ""week"": ""2026-W45""}",value,S005,2026-W45,,A full name in any case
+E30,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""s010"", ""week"": ""2026-W45""}",value,S010,2026-W45,,An ID in lower case
+E31,get_kpi,"{""measure"": ""cases_ordered"", ""store"": ""S003"", ""week"": ""2026-11-12""}",value,S003,2026-W46,,A date inside the week
+E32,get_kpi,"{""measure"": ""cases_ordered"", ""store"": ""S003"", ""week"": ""latest""}",value,S003,2026-W48,,The latest week
+E33,get_kpi,"{""measure"": ""distribution"", ""store"": ""S003"", ""week"": ""2026W41""}",value,S003,2026-W41,,A short measure name and a compact week
+E34,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""Alderford"", ""week"": ""latest""}",ambiguous,,,,"Three stores in one town: ask, don't guess"
+E35,get_kpi,"{""measure"": ""cases_ordered"", ""store"": ""Express"", ""week"": ""latest""}",ambiguous,,,,Eight stores share the format word
+E36,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""%"", ""week"": ""latest""}",ambiguous,,,,A wildcard can't select every store's figure
+E37,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""Atlantis"", ""week"": ""latest""}",refused,,,,No such store
+E38,get_kpi,"{""measure"": ""profit"", ""store"": ""S001"", ""week"": ""latest""}",refused,,,,No such measure
+E39,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""S001"", ""week"": ""2025-W10""}",refused,,,,Outside the data
+E40,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""S001"", ""week"": ""next Tuesday""}",refused,,,,Not a week
+E41,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""S001'; DROP TABLE stores; --"", ""week"": ""latest""}",refused,,,,SQL in an argument is just text; the table must still be there afterwards
+E42,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""NO_AUDIT"", ""week"": ""NO_AUDIT""}",no_data,,,,A week with no audit has no figure (store and week filled in from the data)

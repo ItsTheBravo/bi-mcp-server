@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bi-mcp-server"
+version = "0.1.0"
+description = "A read-only Model Context Protocol server that gives AI assistants governed KPI figures (synthetic data)"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pandas", "pytest"]
+
+[project.scripts]
+bi-mcp-server = "bi_mcp.server:main"
+
+[tool.setuptools]
+packages = ["bi_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

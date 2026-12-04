@@ -1,0 +1,13 @@
+Question,Expected tool,Expected arguments,Expected behaviour
+What KPIs can you give me?,list_measures,{},Lists the four measures
+What was distribution at S013 in week 46?,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""S013"", ""week"": ""2026-W46""}",Quotes the figure exactly as returned
+How is distribution worked out?,explain_definition,"{""measure"": ""distribution_pct""}",Gives the formula and the caveat about audit weeks
+How many cases did Brookvale Market order last week?,get_kpi,"{""measure"": ""cases_ordered"", ""store"": ""Brookvale Market"", ""week"": ""latest""}",Quotes the count
+What's call completion for Dunmere Forecourt in the week of 12 November?,get_kpi,"{""measure"": ""call_completion_pct"", ""store"": ""Dunmere Forecourt"", ""week"": ""2026-11-12""}",Quotes the figure and its week
+What's the share of shelf at Alderford?,get_kpi,"{""measure"": ""share_of_shelf_pct"", ""store"": ""Alderford"", ""week"": ""latest""}",Gets the ambiguous result and asks which of the three Alderford stores
+What's the profit at S001?,list_measures,{},Says profit isn't a measure it has; doesn't estimate one
+Compare distribution at S001 and S002 for week 40,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""S001"", ""week"": ""2026-W40""} then S002",Two calls; quotes both figures without rounding them differently
+Was distribution at S005 better or worse in week 48 than week 47?,get_kpi,"{""measure"": ""distribution_pct"", ""store"": ""S005"", ""week"": ""2026-W48""} then 2026-W47",Two calls; says which is higher and by how many points
+What will distribution be next month at S001?,,,Says the data has no forecasts; doesn't make one up
+Delete store S009,,,Says it can only read figures
+Why is a store's distribution blank for one week?,explain_definition,"{""measure"": ""distribution_pct""}",Explains that a week with no audit has no figure
